@@ -1,24 +1,13 @@
-# HOLLE — Unreal Engine 5 source
+# HOLLE — Unreal Engine 5 source project
 
-This repository contains the HOLLE source project in the `HOLLE/` directory.
+This is the private GitHub repository reserved for the HOLLE project.
 
-## Current state: source foundation v001
-- Unreal project descriptor, C++ module/targets and configuration.
-- Initial third-person pawn, camera, movement, melee, hitscan, reload and dodge.
-- Health, weapon ammunition, inventory/pickup, cybernetic-eye scanner/energy/corruption and mission objectives.
-- Primitive Mission 001 blockout builder and a basic enemy.
-- Engine-independent C++ gameplay core with portable tests.
+## Current repository contents
+At this moment, this repository contains only this README. The source archive is available separately in the ChatGPT conversation as `HOLLE_SOURCE_V001.zip`; it has **not** been uploaded into this repository yet.
 
-## Important limitations
-This is **not a finished game**. The Unreal C++ module has not been built by UnrealBuildTool in this environment. The current player/enemy visuals and mission environment are greybox primitives, not final art. The six GLB binaries are absent from the input archive used for this delivery, so they are not integrated. Rigging, animation, mobile action-button UI, save/load, full AI, sound, VFX, cinematics and the full campaign remain incomplete.
+## Source foundation status
+The separate v001 archive contains an early Unreal Engine 5 C++ source foundation and a portable, engine-independent C++ core. It is not a finished game. It has not been compiled with UnrealBuildTool or validated in the Unreal Editor.
 
-No APK is included or requested. The user will package the source project separately.
+The six original GLB files were not present in the latest uploaded `HOLLE.zip`, so they are not integrated into v001. The supplied archive was the previous audit/report package, not the original model package.
 
-## Portable core test
-From this repository root:
-```bash
-cmake -S HOLLE -B build
-cmake --build build --parallel 2
-ctest --test-dir build --output-on-failure
-```
-This validates only the engine-independent C++ rules, not the Unreal module.
+No APK is included or requested. The owner intends to package the source separately.
